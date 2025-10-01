@@ -1,0 +1,12 @@
+2025-09-29T07:26:08+00:00 DEBUG #6071 - [New Request] GET /wordpress/wp-admin/plugins.php
+2025-09-29T07:26:08+00:00 DEBUG #6071 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-09-29T07:26:08+00:00 ERROR #6071 - Failed to delete webhooks: [Error] Not Found
+2025-09-29T07:26:08+00:00 INFO #6071 - Webhooks deleted.
